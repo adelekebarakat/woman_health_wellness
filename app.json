@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Cycle Tracker",
+    "slug": "menstrual-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "cycletracker",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.cycletracker",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Allow Cycle Tracker to use Face ID to unlock your private health data."
+      }
+    },
+    "android": {
+      "package": "com.example.cycletracker",
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow Cycle Tracker to use Face ID to unlock your private health data."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#C9897A"
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

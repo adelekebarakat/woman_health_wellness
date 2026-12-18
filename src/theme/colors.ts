@@ -1,0 +1,20 @@
+export const colors = {
+  bg: '#FAF7F5',
+  surface: '#FFFFFF',
+  surfaceAlt: '#F3EEEB',
+  text: '#2E2A28',
+  textMuted: '#6F6763',
+  border: '#E6DEDA',
+  accent: '#C9897A', // soft warm terracotta/blush
+  accentSoft: '#F2E3DE',
+  accentDark: '#A96A5D',
+  danger: '#B85C5C',
+  success: '#6E9C7A',
+  period: '#C9897A',
+  periodSoft: '#F5E8E5',
+  fertile: '#D8B7A8',
+  fertileSoft: '#FAF1EE',
+  ovulation: '#B97A6B',
+  todayRing: '#8E766E',
+  white: '#FFFFFF',
+} as const;
